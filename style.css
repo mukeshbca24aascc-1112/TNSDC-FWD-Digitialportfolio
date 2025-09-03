@@ -1,0 +1,315 @@
+/* Global */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  font-family: "Poppins", sans-serif;
+
+  background: #eaf6fb; /* pastel blue */
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Header */
+
+header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 15px 50px;
+
+  background: #0077b6; /* deep pastel blue */
+
+  color: white;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+}
+
+header h1 {
+
+  font-size: 24px;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin-left: 20px;
+
+  font-weight: bold;
+
+  transition: color 0.3s ease;
+
+}
+
+nav a:hover {
+
+  color: #ffb703;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  text-align: center;
+
+  padding: 100px 20px;
+
+  background: linear-gradient(135deg, #caf0f8, #90e0ef);
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+.hero h2 {
+
+  font-size: 48px;
+
+  color: #03045e;
+
+  margin-bottom: 15px;
+
+}
+
+.hero p {
+
+  font-size: 20px;
+
+  color: #023047;
+
+}
+
+/* Moving Car Animation */
+
+.car {
+
+  font-size: 50px;
+
+  position: absolute;
+
+  bottom: 20px;
+
+  left: -100px;
+
+  animation: drive 6s linear infinite;
+
+}
+
+@keyframes drive {
+
+  from { left: -100px; }
+
+  to { left: 100%; }
+
+}
+
+/* Section */
+
+section {
+
+  padding: 70px 50px;
+
+  background: white;
+
+  margin: 30px auto;
+
+  width: 85%;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  opacity: 0;
+
+  transform: translateY(50px);
+
+  animation: fadeInUp 1s forwards;
+
+}
+
+section:nth-child(odd) {
+
+  background: #f0f9ff;
+
+}
+
+section h2 {
+
+  color: #023047;
+
+  margin-bottom: 20px;
+
+}
+
+ul {
+
+  list-style: square;
+
+  padding-left: 20px;
+
+}
+
+/* Animations */
+
+@keyframes fadeInUp {
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+/* Cars Special Section */
+
+.cars-theme {
+
+  text-align: center;
+
+  background: linear-gradient(120deg, #90e0ef, #48cae4);
+
+}
+
+.cars-theme h2 {
+
+  font-size: 30px;
+
+  color: #03045e;
+
+}
+
+.cars-theme p {
+
+  font-size: 18px;
+
+  color: #023047;
+
+}
+/* Contact Form */
+
+.contact-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 20px;
+
+}
+
+.contact-form input,
+
+.contact-form textarea {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  resize: none;
+
+  transition: border 0.3s ease;
+
+}
+
+.contact-form input:focus,
+
+.contact-form textarea:focus {
+
+  border-color: #0077b6;
+
+  outline: none;
+
+}
+
+.contact-form button {
+
+  padding: 12px;
+
+  background-color: #0077b6;
+
+  color: white;
+
+  font-size: 16px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: background-color 0.3s ease;
+
+}
+
+.contact-form button:hover {
+
+  background-color: #023e8a;
+
+}
+.success-message {
+
+  margin-top: 10px;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  transition: opacity 0.5s ease;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #0077b6;
+
+  color: white;
+
+  margin-top: 20px;
+
+}
